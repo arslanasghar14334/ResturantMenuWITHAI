@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Delicious Bites Restaurant</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+	<header>
+		<div class="navbar">
+			<h1 class="logo">Delicious Bites</h1>
+			<nav>
+				<a href="#menu">Menu</a>
+				<a href="#about">About</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</div>
+		<section class="hero">
+			<div class="hero-content">
+				<h2>Welcome to Delicious Bites</h2>
+				<p>Experience the taste of freshness and quality in every bite.</p>
+				<a href="#menu" class="cta-btn">View Menu</a>
+			</div>
+		</section>
+	</header>
+	<main>
+		<section id="menu">
+			<h2>Our Menu</h2>
+			<div class="menu-items">
+				<div class="menu-item">
+					<img src="pizza.jpg" alt="Margherita Pizza">
+					<div class="menu-info">
+						<h3>Margherita Pizza</h3>
+						<p>Classic delight with fresh tomatoes, mozzarella, and basil.</p>
+					</div>
+				</div>
+				<div class="menu-item">
+					<img src="salad.avif" alt="Grilled Chicken Salad">
+					<div class="menu-info">
+						<h3>Grilled Chicken Salad</h3>
+						<p>Fresh greens topped with grilled chicken, cherry tomatoes, and vinaigrette.</p>
+					</div>
+				</div>
+				<div class="menu-item">
+					<img src="lawa.jng.jpg" alt="Chocolate Lava Cake">
+					<div class="menu-info">
+						<h3>Chocolate Lava Cake</h3>
+						<p>Warm chocolate cake with a gooey center, served with vanilla ice cream.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="about">
+			<h2>About Us</h2>
+			<div style="display: flex; align-items: flex-start; gap: 2rem; flex-wrap: wrap;">
+				<i class="fas fa-utensils fa-3x" style="color: #b22222;"></i>
+				<p style="flex:1; min-width:220px;">Welcome to Delicious Bites! We serve fresh, tasty meals made with love. Our cozy atmosphere and friendly staff make every visit special. Whether you're here for a family dinner or a quick lunch, we promise a memorable experience.</p>
+			</div>
+		</section>
+		<section id="testimonials">
+			<h2>What Our Customers Say</h2>
+			<div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+				<div style="background:#fffbe7; border-radius:12px; box-shadow:0 2px 8px #ffd70033; padding:1.2rem 1.5rem; max-width:320px;">
+					<i class="fas fa-star" style="color:#ffd700;"></i>
+					<p>“The best pizza in town! Friendly staff and cozy vibes.”</p>
+					<span style="font-weight:500; color:#b22222;">– Sarah K.</span>
+				</div>
+				<div style="background:#fffbe7; border-radius:12px; box-shadow:0 2px 8px #ffd70033; padding:1.2rem 1.5rem; max-width:320px;">
+					<i class="fas fa-star" style="color:#ffd700;"></i>
+					<p>“Fresh ingredients and amazing desserts. Highly recommend!”</p>
+					<span style="font-weight:500; color:#b22222;">– Ahmed R.</span>
+				</div>
+			</div>
+		</section>
+		<section id="contact">
+			<h2>Contact</h2>
+			<div style="display:flex; gap:2rem; flex-wrap:wrap; align-items:flex-start;">
+				<div style="flex:1; min-width:220px;">
+					<p><i class="fas fa-envelope"></i> <a href="mailto:info@deliciousbites.com">info@deliciousbites.com</a></p>
+					<p><i class="fas fa-phone"></i> <a href="tel:1234567890">(123) 456-7890</a></p>
+					<p><i class="fas fa-map-marker-alt"></i> 123 Foodie Lane, Flavor Town</p>
+				</div>
+				<form style="flex:1; min-width:220px; background:#ffe4e1; border-radius:10px; padding:1.2rem; box-shadow:0 2px 8px #ffd70022;" autocomplete="off">
+					<label for="name" style="font-weight:500;">Name:</label><br>
+					<input type="text" id="name" name="name" required style="width:100%;padding:0.5rem;margin-bottom:0.7rem;border-radius:5px;border:1px solid #ccc;"><br>
+					<label for="email" style="font-weight:500;">Email:</label><br>
+					<input type="email" id="email" name="email" required style="width:100%;padding:0.5rem;margin-bottom:0.7rem;border-radius:5px;border:1px solid #ccc;"><br>
+					<label for="message" style="font-weight:500;">Message:</label><br>
+					<textarea id="message" name="message" rows="3" required style="width:100%;padding:0.5rem;margin-bottom:0.7rem;border-radius:5px;border:1px solid #ccc;"></textarea><br>
+					<button type="submit" class="cta-btn" style="width:100%;">Send Message</button>
+				</form>
+			</div>
+		</section>
+	</main>
+	<footer>
+		<p>&copy; 2025 Delicious Bites. All rights reserved.</p>
+	</footer>
+</body>
+</html>
